@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Electrical Assemblies</title>
+<style>
+body { font-family: Arial; margin: 40px; }
+img { max-width: 600px; border: 1px solid #ccc; display: block; margin-bottom: 12px; }
+table { border-collapse: collapse; margin-top: 20px; }
+td, th { border: 1px solid #aaa; padding: 6px 10px; }
+th { background: #f0f0f0; }
+</style>
+</head>
+
+<body>
+
+<h1>Low Voltage – Data Cable Outlet (2 Port)</h1>
+
+<img src="https://cdn.adiglobaldistribution.us/pim/500X500/10057/1012016520_lg.jpg" alt="Leviton 2 Port Faceplate">
+<img src="https://cdn11.bigcommerce.com/s-wlejmk/images/stencil/1280x1280/products/799/6386/white_leviton_cat6_ethernet_jack_61110_rw6__30445.1361482598.jpg" alt="Leviton Cat6 Jack">
+<img src="https://cdn.shopify.com/s/files/1/0334/4459/3795/products/S6PLB-CE-WH-3T_1600x.jpg" alt="Superior Essex Cat6 Cable">
+
+<table>
+<tr><th>Qty</th><th>Part #</th><th>Description</th></tr>
+<tr><td>1</td><td>Leviton 41080-2WP</td><td>2 Port Faceplate, White</td></tr>
+<tr><td>2</td><td>Leviton 61110-RW6</td><td>Cat6 Keystone Jack, White</td></tr>
+<tr><td>300</td><td>Superior Essex 77-240-4B</td><td>Cat6 Cable, White (Feet)</td></tr>
+</table>
+
+<h1>Low Voltage – Data Cable Outlet (3 Port)</h1>
+
+<img src="https://cdn.adiglobaldistribution.us/pim/500X500/10057/1012016523_lg.jpg" alt="Leviton 3 Port Faceplate">
+<img src="https://cdn11.bigcommerce.com/s-wlejmk/images/stencil/1280x1280/products/799/6386/white_leviton_cat6_ethernet_jack_61110_rw6__30445.1361482598.jpg" alt="Leviton Cat6 Jack">
+<img src="https://cdn.shopify.com/s/files/1/0334/4459/3795/products/S6PLB-CE-WH-3T_1600x.jpg" alt="Superior Essex Cat6 Cable">
+
+<table>
+<tr><th>Qty</th><th>Part #</th><th>Description</th></tr>
+<tr><td>1</td><td>Leviton 41080-3WP</td><td>3 Port Faceplate, White</td></tr>
+<tr><td>3</td><td>Leviton 61110-RW6</td><td>Cat6 Keystone Jack, White</td></tr>
+<tr><td>450</td><td>Superior Essex 77-240-4B</td><td>Cat6 Cable, White (Feet)</td></tr>
+</table>
+
+<h1>Low Voltage – Data Cable Outlet (4 Port)</h1>
+
+<img src="https://images.datacomtools.com/images3/leviton/Faceplates/41080-4wp.jpg" alt="Leviton 4 Port Faceplate">
+<img src="https://cdn11.bigcommerce.com/s-wlejmk/images/stencil/1280x1280/products/799/6386/white_leviton_cat6_ethernet_jack_61110_rw6__30445.1361482598.jpg" alt="Leviton Cat6 Jack">
+<img src="https://cdn.shopify.com/s/files/1/0334/4459/3795/products/S6PLB-CE-WH-3T_1600x.jpg" alt="Superior Essex Cat6 Cable">
+
+<table>
+<tr><th>Qty</th><th>Part #</th><th>Description</th></tr>
+<tr><td>1</td><td>Leviton 41080-4WP</td><td>4 Port Faceplate, White</td></tr>
+<tr><td>4</td><td>Leviton 61110-RW6</td><td>Cat6 Keystone Jack, White</td></tr>
+<tr><td>600</td><td>Superior Essex 77-240-4B</td><td>Cat6 Cable, White (Feet)</td></tr>
+</table>
+
+<h1>Low Voltage – Access Control Door Assembly</h1>
+
+<img src="https://www.hidglobal.com/sites/default/files/product-images/signo_reader.jpg" alt="HID Card Reader">
+<img src="https://cdn11.bigcommerce.com/s-8vkyh0sypi/images/stencil/1280x1280/products/605/2057/rex_motion.webp" alt="Request to Exit Motion">
+<img src="https://www.securitycameraking.com/media/catalog/product/m/a/magnetic_door_contact_surface.jpg" alt="Door Contact">
+<img src="https://m.media-amazon.com/images/I/61tKknkZ6SL.jpg" alt="Electric Strike">
+<img src="https://www.windycitywire.com/wp-content/uploads/Composite-Cable.jpg" alt="Windy City Composite Cable">
+
+<table>
+<tr><th>Qty</th><th>Part #</th><th>Description</th></tr>
+<tr><td>1</td><td>HID Signo</td><td>Card Reader</td></tr>
+<tr><td>1</td><td>N/A</td><td>Request to Exit Motion Detector</td></tr>
+<tr><td>1</td><td>N/A</td><td>Door Position Switch</td></tr>
+<tr><td>1</td><td>N/A</td><td>Electric Strike</td></tr>
+<tr><td>150</td><td>Windy City Composite</td><td>Composite Access Control Cable (Feet)</td></tr>
+</table>
+
+</body>
+</html>
